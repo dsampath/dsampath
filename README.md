@@ -31,3 +31,11 @@ Built with **Medha Ghatikesh**, who did the majority of the work. I contributed 
 I wanted to build apps for my Apple TV and Android TV, so I tried doing it with Codex. The experience was fun enough to turn into a reusable starting point for other people.
 
 Two native sample apps, a Codex skill, and a Claude Code plugin. Bring your own idea, get it on a screen, and make something you’ll enjoy using. [Take it for a spin →](https://github.com/dsampath/tv-app-starter#readme)
+
+## Games
+
+### [Ramayana: The Epic Game](https://theramayanagame.com/)
+
+An indie action-adventure for iPhone and iPad. Play as Rama in the forest of exile, defend the hut at Panchavati, and take to the skies as Jatayu.
+
+We built it as a family. I worked on the infrastructure, music, characters, and visual effects.
