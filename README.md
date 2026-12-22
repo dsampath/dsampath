@@ -8,6 +8,8 @@ Agentic coding makes this an especially exciting time to build. More people can 
 
 This is my small attempt at building software, learning in the open, and sharing a few starting points along the way.
 
+[![GitHub contributions over the past year](./contributions.svg)](https://github.com/dsampath?tab=overview#js-contribution-activity-description)
+
 ## AI Defense
 
 ### [DefenseClaw](https://github.com/cisco-ai-defense/defenseclaw)
