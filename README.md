@@ -8,7 +8,10 @@ Agentic coding makes this an especially exciting time to build. More people can 
 
 This is my small attempt at building software, learning in the open, and sharing a few starting points along the way.
 
-[![GitHub contributions over the past year](./contributions.svg)](https://github.com/dsampath?tab=overview#js-contribution-activity-description)
+<picture>
+  <source media="(max-width: 700px)" srcset="./contributions-mobile.svg">
+  <img src="./contributions.svg" alt="GitHub contributions over the past year" width="100%">
+</picture>
 
 ## AI Defense
 

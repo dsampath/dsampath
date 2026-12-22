@@ -64,3 +64,30 @@ for i in range(5):
 label(width - 35, 140, "More")
 svg.append('</svg>')
 Path("contributions.svg").write_text("\n".join(svg) + "\n")
+
+# Stack the same weeks in two rows for narrow screens.
+split = 27
+mobile_width = 39 + split * 14
+mobile = svg[:svg.index('}</style>') + 1]
+mobile[0] = mobile[0].replace(f'{width} 147', f'{mobile_width} 284').replace(
+    f'width="{width}"', f'width="{mobile_width}"')
+svg = mobile
+for panel in range(2):
+    offset = panel * 134
+    for i, name in enumerate(["Mon", "Wed", "Fri"]):
+        label(0, offset + 44 + 28 * i, name)
+    for day, level in days:
+        week, row = divmod((day - start).days, 7)
+        if week // split != panel:
+            continue
+        x = 39 + week % split * 14
+        if row == 0 and (week % split == 0 or (day.day <= 7 and week % split >= 3)) and x + 28 <= mobile_width:
+            label(x, offset + 13, day.strftime("%b"))
+        square(x, offset + 21 + row * 14, level)
+label(0, 277, f"{total[1]} contributions in the last year")
+label(mobile_width - 143, 277, "Less")
+for i in range(5):
+    square(mobile_width - 110 + 14 * i, 267, i)
+label(mobile_width - 35, 277, "More")
+svg.append('</svg>')
+Path("contributions-mobile.svg").write_text("\n".join(svg) + "\n")
