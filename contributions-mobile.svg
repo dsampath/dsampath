@@ -400,6 +400,7 @@
 <rect x="389" y="183" width="11" height="11" rx="2" class="l1"/>
 <rect x="389" y="197" width="11" height="11" rx="2" class="l0"/>
 <rect x="389" y="211" width="11" height="11" rx="2" class="l0"/>
+<rect x="389" y="225" width="11" height="11" rx="2" class="l0"/>
 <text x="0" y="277">1,005 contributions in the last year</text>
 <text x="274" y="277">Less</text>
 <rect x="307" y="267" width="11" height="11" rx="2" class="l0"/>
